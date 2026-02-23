@@ -33,13 +33,11 @@ export function LayerPanel() {
         open={layerPanelOpen}
         onClose={toggleLayerPanel}
         mask={false}
-        width={isMobile ? '80%' : 320}
         closeIcon={<CloseOutlined />}
         styles={{
           body: { padding: '8px 16px' },
-          wrapper: { position: 'absolute' },
+          wrapper: { width: isMobile ? '80%' : 320 },
         }}
-        getContainer={false}
       >
         {layers.length === 0 ? (
           <Typography.Text type="secondary">

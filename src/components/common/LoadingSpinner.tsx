@@ -8,12 +8,8 @@ interface LoadingSpinnerProps {
 export function LoadingSpinner({ tip = 'Loading...', fullScreen = false }: LoadingSpinnerProps) {
   if (fullScreen) {
     return (
-      <Flex
-        justify="center"
-        align="center"
-        style={{ width: '100%', height: '100vh' }}
-      >
-        <Spin size="large" tip={tip}>
+      <Flex justify="center" align="center" style={{ width: '100%', height: '100vh' }}>
+        <Spin size="large" description={tip}>
           <div style={{ padding: 50 }} />
         </Spin>
       </Flex>
@@ -22,7 +18,7 @@ export function LoadingSpinner({ tip = 'Loading...', fullScreen = false }: Loadi
 
   return (
     <Flex justify="center" align="center" style={{ width: '100%', padding: 48 }}>
-      <Spin size="large" tip={tip}>
+      <Spin size="large" description={tip}>
         <div style={{ padding: 50 }} />
       </Spin>
     </Flex>

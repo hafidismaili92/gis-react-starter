@@ -49,8 +49,7 @@ export function AppSidebar() {
         placement="left"
         open={!sidebarCollapsed}
         onClose={() => setSidebarCollapsed(true)}
-        width={240}
-        styles={{ body: { padding: 0, background: '#001529' } }}
+        styles={{ body: { padding: 0, background: '#001529' }, wrapper: { width: 240 } }}
         closable={false}
       >
         <div

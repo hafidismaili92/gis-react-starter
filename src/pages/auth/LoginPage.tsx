@@ -57,8 +57,8 @@ export function LoginPage() {
 
         <Form.Item>
           <Flex justify="end">
-            <Link to={ROUTES.FORGOT_PASSWORD}>
-              <Typography.Link>Forgot password?</Typography.Link>
+            <Link to={ROUTES.FORGOT_PASSWORD} style={{ color: '#1677ff' }}>
+              Forgot password?
             </Link>
           </Flex>
         </Form.Item>
